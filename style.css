@@ -2177,16 +2177,7 @@ header.fixed-header.scrolled {
 
 /* Dots Navigation */
 .scroll-dots-nav {
-  position: fixed;
-  right: 2.5rem;
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  z-index: 1000;
-  transition: opacity 0.5s ease, visibility 0.5s ease;
-  pointer-events: auto;
+  display: none !important;
 }
 
 .scroll-dot-btn {

@@ -1041,9 +1041,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  window.addEventListener('resize', checkSlideshowActive);
-  window.addEventListener('load', checkSlideshowActive);
-  checkSlideshowActive();
+  // window.addEventListener('resize', checkSlideshowActive);
+  // window.addEventListener('load', checkSlideshowActive);
+  // checkSlideshowActive();
 });
 
 /* =====================
